@@ -1,0 +1,9 @@
+02/07/2026 20:12:30 : Preliminaries complete. Initiating ETL process
+02/07/2026 20:12:32 : Data extraction complete. Initiating Transformation process
+02/07/2026 20:12:32 : Data transformation complete. Initiating loading process
+02/07/2026 20:12:32 : Data saved to CSV file
+02/07/2026 20:12:32 : Data saved to JSON file
+02/07/2026 20:12:32 : SQL Connection initiated.
+02/07/2026 20:12:32 : Data loaded to Database as table. Running the query
+02/07/2026 20:12:33 : Process Complete
+02/07/2026 20:12:33 : Server Connection closed
